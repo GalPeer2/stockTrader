@@ -1,0 +1,26 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "shell": "powershell",
+            "command": "& 'C:\\Users\\User\\Desktop\\stockTrader\\.claude\\hooks\\update_readme.ps1'"
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "shell": "powershell",
+            "command": "& 'C:\\Users\\User\\Desktop\\stockTrader\\.claude\\hooks\\log_prompt.ps1'"
+          }
+        ]
+      }
+    ]
+  }
+}

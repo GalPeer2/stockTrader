@@ -1,0 +1,65 @@
+﻿2026-05-07 17:26:59
+
+---
+2026-05-07 17:27:28
+test prompt: create claude md file
+---
+2026-05-07 17:27:51
+second test: verifying inline command
+---
+2026-05-07 17:35:46
+<ide_opened_file>The user opened the file c:\Users\User\Desktop\stockTrader\CLAUDE.md in the IDE. This may or may not be related to the current task.</ide_opened_file>
+https://github.com/GalPeer2/stockTrader.git initialize the folder to the git repo
+---
+============================================================
+Date    : 2026-05-07 17:38:07
+Session : abc12345-def6-7890-ghij-klmnopqrstuv
+Prompt# : 1
+------------------------------------------------------------
+in prompt log - save the prompt with context, session, metadata
+
+Context : Setting up richer prompt logging with session/metadata, and adding per-response Claude usage tips
+Tags    : config, learning, hooks
+
+============================================================
+Date    : 2026-05-07 17:39:42
+Session : 7ba57f82-c8ea-41c7-8c46-bdc694d04f64
+Prompt# : 1
+------------------------------------------------------------
+create git ignore + readme + add a hook to update readme after every promt if requried
+
+============================================================
+Date    : 2026-05-07 17:50:16
+Session : 7ba57f82-c8ea-41c7-8c46-bdc694d04f64
+Prompt# : 2
+------------------------------------------------------------
+<ide_opened_file>The user opened the file c:\Users\User\Desktop\stockTrader\.claude\settings.json in the IDE. This may or may not be related to the current task.</ide_opened_file>
+why using nodejs script and not similar to the promt logger with the data you already hold
+
+============================================================
+Date    : 2026-05-07 18:00:55
+Session : 7ba57f82-c8ea-41c7-8c46-bdc694d04f64
+Prompt# : 3
+------------------------------------------------------------
+<ide_opened_file>The user opened the file c:\Users\User\Desktop\stockTrader\.gitignore in the IDE. This may or may not be related to the current task.</ide_opened_file>
+make the commans more readable
+
+============================================================
+Date    : 2026-05-07 18:02:55
+Session : 6d99ee8e-2e38-4294-ba62-69790c42da22
+Prompt# : 1
+------------------------------------------------------------
+<ide_opened_file>The user opened the file c:\Users\User\Desktop\stockTrader\prompt-log.txt in the IDE. This may or may not be related to the current task.</ide_opened_file>
+initialize the project to template react frontend + nest backend using typescript and vite
+
+
+Context : Initialize monorepo project structure with React+Vite+TypeScript frontend (client/) and NestJS+TypeScript backend (server/) with a root package.json wiring both via concurrently
+Tags    : feature, config
+============================================================
+Date    : 2026-05-08 15:08:08
+Session : 7ba57f82-c8ea-41c7-8c46-bdc694d04f64
+Prompt# : 4
+------------------------------------------------------------
+<ide_opened_file>The user opened the file c:\Users\User\Desktop\stockTrader\.claude\settings.json in the IDE. This may or may not be related to the current task.</ide_opened_file>
+lint setting.json, make the command itself more readable, use external file script etc
+
